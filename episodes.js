@@ -218,7 +218,7 @@ window.EPISODES = [
     "title": "Barrow Deep - The Water Break Wipe",
     "category": "Raid",
     "location": "Barrow Deep",
-    "summary": "Khalith the Dreadspinner fixates on Moo Peng during an ill-timed water break, triggering a chain reaction that wipes the entire raid. Hydration comes at a price.",
+    "summary": "Moo Peng takes an ill-timed sip of water during Chillhowl's encounter. One snowball later, the entire raid discovers the true cost of hydration.",
     "cast": [
       "Decon Frosty",
       "Niko Tin",
