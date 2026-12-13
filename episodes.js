@@ -1,31 +1,203 @@
-// Add future episodes here. Use the exact image filename, including extension.
-const usualCast = ["Decon Frosty", "Niko Tin", "Tipi Zhanshi", "Nimashet Pryde", "Moo Peng"];
-const tiger = "Ta’shkal";
-const castByEpisode = {
-  1: [...usualCast, tiger],
-  2: [...usualCast, tiger],
-  3: [...usualCast],
-  4: [...usualCast, tiger],
-  5: ["Decon Frosty", "Tipi Zhanshi", "Nimashet Pryde", "Moo Peng", "Moogorn Bullring", tiger],
-  6: [...usualCast, tiger],
-  7: [...usualCast, tiger],
-  8: [...usualCast, "Moogorn Bullring", "Marvo Martia", "Dizzy Sneak", "Azoic Walker", "Zeph Haropi", tiger],
-  9: [...usualCast],
-  10: [...usualCast],
-  11: ["Decon Frosty", "Nimashet Pryde"],
-  12: ["Decon Frosty", "Azoic Walker", "Mireile Hopedrain", "Vespera Ashward", "Nimashet Pryde"]
-};
 window.EPISODES = [
-[1,'BRD — The Gauntlet','Dungeon','Blackrock Depths','The healer learns that ranged mobs have excellent aim.'],
-[2,'Scholomance — The Quest Turn-In','Dungeon','Scholomance','A little too much speed, a little too much daze.'],
-[3,'Scholomance — The Gandling Lockdown','Dungeon','Scholomance','Trapped behind a grate with three undead.'],
-[4,'Stratholme — Roach Problem','Dungeon','Stratholme','Niko faces an untargetable nuisance.'],
-[5,'Ezra Grimm’s Smoke Break','Dungeon','Stratholme','A disastrous pull and a very smug enemy.'],
-[6,'The Abomination Pull','Dungeon','Stratholme','Too many abominations, not enough escape routes.'],
-[7,'Shaper’s Terrace — Double Cable Failure','Dungeon','Shaper’s Terrace','Three hidden stalkers and two unreliable engineers.'],
-[8,'UBRS — The Last Thunderclap','Raid','Upper Blackrock Spire','Ten guildies, zero mana, one costly victory.'],
-[9,'Dire Maul — The Overpull Disaster','Dungeon','Dire Maul','A rare book and an expensive repair bill.'],
-[10,'The Troll Adventure (Interrupted)','Other','Server maintenance','The ultimate enemy: a server shutdown.'],
-[11,'Maraudon — The Blackstone Ring Curse','Solo','Maraudon','The ring drops as soon as Nima arrives. Naturally.'],
-[12,'King Mosh — The Tooth of Revenge','Open world','Un’Goro Crater','A failed hunt becomes a five-player revenge mission.']
-].map(([id,title,category,location,summary])=>({id,title,category,location,summary,cast:castByEpisode[id] || [],image:`images/comics/episode-${String(id).padStart(2,'0')}.jpeg`,thumb:`images/thumbs/episode-${String(id).padStart(2,'0')}.webp`}));
+  {
+    "id": 1,
+    "title": "BRD — The Gauntlet",
+    "category": "Dungeon",
+    "location": "Blackrock Depths",
+    "summary": "The healer learns that ranged mobs have excellent aim.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal"
+    ],
+    "image": "images/comics/episode-01.jpeg",
+    "thumb": "images/thumbs/episode-01.webp"
+  },
+  {
+    "id": 2,
+    "title": "Scholomance — The Quest Turn-In",
+    "category": "Dungeon",
+    "location": "Scholomance",
+    "summary": "A little too much speed, a little too much daze.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal"
+    ],
+    "image": "images/comics/episode-02.jpeg",
+    "thumb": "images/thumbs/episode-02.webp"
+  },
+  {
+    "id": 3,
+    "title": "Scholomance — The Gandling Lockdown",
+    "category": "Dungeon",
+    "location": "Scholomance",
+    "summary": "Trapped behind a grate with three undead.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng"
+    ],
+    "image": "images/comics/episode-03.jpeg",
+    "thumb": "images/thumbs/episode-03.webp"
+  },
+  {
+    "id": 4,
+    "title": "Stratholme — Roach Problem",
+    "category": "Dungeon",
+    "location": "Stratholme",
+    "summary": "Niko faces an untargetable nuisance.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal"
+    ],
+    "image": "images/comics/episode-04.jpeg",
+    "thumb": "images/thumbs/episode-04.webp"
+  },
+  {
+    "id": 5,
+    "title": "Ezra Grimm’s Smoke Break",
+    "category": "Dungeon",
+    "location": "Stratholme",
+    "summary": "A disastrous pull and a very smug enemy.",
+    "cast": [
+      "Decon Frosty",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Moogorn Bullring",
+      "Ta’shkal"
+    ],
+    "image": "images/comics/episode-05.jpeg",
+    "thumb": "images/thumbs/episode-05.webp"
+  },
+  {
+    "id": 6,
+    "title": "The Abomination Pull",
+    "category": "Dungeon",
+    "location": "Stratholme",
+    "summary": "Too many abominations, not enough escape routes.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal"
+    ],
+    "image": "images/comics/episode-06.jpeg",
+    "thumb": "images/thumbs/episode-06.webp"
+  },
+  {
+    "id": 7,
+    "title": "Shaper’s Terrace — Double Cable Failure",
+    "category": "Dungeon",
+    "location": "Shaper’s Terrace",
+    "summary": "Three hidden stalkers and two unreliable engineers.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal"
+    ],
+    "image": "images/comics/episode-07.jpeg",
+    "thumb": "images/thumbs/episode-07.webp"
+  },
+  {
+    "id": 8,
+    "title": "UBRS — The Last Thunderclap",
+    "category": "Raid",
+    "location": "Upper Blackrock Spire",
+    "summary": "Ten guildies, zero mana, one costly victory.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Moogorn Bullring",
+      "Marvo Martia",
+      "Dizzy Sneak",
+      "Azoic Walker",
+      "Zeph Haropi",
+      "Ta’shkal"
+    ],
+    "image": "images/comics/episode-08.jpeg",
+    "thumb": "images/thumbs/episode-08.webp"
+  },
+  {
+    "id": 9,
+    "title": "Dire Maul — The Overpull Disaster",
+    "category": "Dungeon",
+    "location": "Dire Maul",
+    "summary": "A rare book and an expensive repair bill.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng"
+    ],
+    "image": "images/comics/episode-09.jpeg",
+    "thumb": "images/thumbs/episode-09.webp"
+  },
+  {
+    "id": 10,
+    "title": "The Troll Adventure (Interrupted)",
+    "category": "Other",
+    "location": "Server maintenance",
+    "summary": "The ultimate enemy: a server shutdown.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng"
+    ],
+    "image": "images/comics/episode-10.jpeg",
+    "thumb": "images/thumbs/episode-10.webp"
+  },
+  {
+    "id": 11,
+    "title": "Maraudon — The Blackstone Ring Curse",
+    "category": "Solo",
+    "location": "Maraudon",
+    "summary": "The ring drops as soon as Nima arrives. Naturally.",
+    "cast": [
+      "Decon Frosty",
+      "Nimashet Pryde"
+    ],
+    "image": "images/comics/episode-11.jpeg",
+    "thumb": "images/thumbs/episode-11.webp"
+  },
+  {
+    "id": 12,
+    "title": "King Mosh — The Tooth of Revenge",
+    "category": "Open world",
+    "location": "Un’Goro Crater",
+    "summary": "A failed hunt becomes a five-player revenge mission.",
+    "cast": [
+      "Decon Frosty",
+      "Azoic Walker",
+      "Mireile Hopedrain",
+      "Vespera Ashward",
+      "Nimashet Pryde"
+    ],
+    "image": "images/comics/episode-12.jpeg",
+    "thumb": "images/thumbs/episode-12.webp"
+  }
+];
