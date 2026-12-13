@@ -212,5 +212,27 @@ window.EPISODES = [
     ],
     "image": "images/comics/episode-13.jpeg",
     "thumb": "images/thumbs/episode-13.webp"
+  },
+  {
+    "id": 14,
+    "title": "Barrow Deep - The Water Break Wipe",
+    "category": "Raid",
+    "location": "Barrow Deep",
+    "summary": "Khalith the Dreadspinner fixates on Moo Peng during an ill-timed water break, triggering a chain reaction that wipes the entire raid. Hydration comes at a price.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal",
+      "Moogorn Bullring",
+      "Azoic Walker",
+      "Zeph Haropi",
+      "Vespera Ashward",
+      "Zek Zenxi"
+    ],
+    "image": "images/comics/episode-14.jpeg",
+    "thumb": "images/thumbs/episode-14.webp"
   }
 ];
