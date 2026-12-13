@@ -1,5 +1,5 @@
 window.CHARACTERS = [
-['Decon Frosty','Male Tauren · Restoration Druid','White fur, feathered shoulders and a glowing healing mace.',''],
+['Decon Frosty','Male Tauren · Restoration Druid','White fur, feathered shoulders and a glowing healing mace.','decon.webp'],
 ['Niko Tin','Male Tauren · Warrior Tank','Silver plate, Scarlet Crusade tabard, sword and shield.','niko.webp'],
 ['Tipi Zhanshi','Female Undead · Warrior','Silver shoulders and red-orange armour.','tipi.webp'],
 ['Nimashet Pryde','Female Skyborn · Rogue','Blue hair, eyepatch and dark leather armour.','nima.webp'],
