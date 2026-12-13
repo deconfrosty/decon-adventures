@@ -199,5 +199,18 @@ window.EPISODES = [
     ],
     "image": "images/comics/episode-12.jpeg",
     "thumb": "images/thumbs/episode-12.webp"
+  },
+  {
+    "id": 13,
+    "title": "Enchanting Without Insight",
+    "category": "Other",
+    "location": "Orgrimmar",
+    "summary": "Decon enchants the wrong staff, buys the materials twice, and somehow manages to blame Azoic for his own mistake.",
+    "cast": [
+      "Decon Frosty",
+      "Azoic Walker"
+    ],
+    "image": "images/comics/episode-13.jpeg",
+    "thumb": "images/thumbs/episode-13.webp"
   }
 ];
