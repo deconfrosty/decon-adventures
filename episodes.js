@@ -234,5 +234,27 @@ window.EPISODES = [
     ],
     "image": "images/comics/episode-14.jpeg",
     "thumb": "images/thumbs/episode-14.webp"
+  },
+  {
+    "id": 15,
+    "title": "Barrow Deeps — Two Down, Three to Go",
+    "category": "Raid",
+    "location": "Barrow Deeps",
+    "summary": "Ten raiders, two bosses defeated and Khalith the Dreadspinner down to 17%. A memorable raid night filled with teamwork, repair bills and questionable water breaks. We'll be back!",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal",
+      "Moogorn Bullring",
+      "Azoic Walker",
+      "Zeph Haropi",
+      "Vespera Ashward",
+      "Zek Zenxi"
+    ],
+    "image": "images/comics/episode-15.jpeg",
+    "thumb": "images/thumbs/episode-15.webp"
   }
 ];
