@@ -255,6 +255,10 @@ window.EPISODES = [
       "Zek Zenxi"
     ],
     "image": "images/comics/episode-15.jpeg",
-    "thumb": "images/thumbs/episode-15.webp"
+    "thumb": "images/thumbs/episode-15.webp",
+    "type": "memory",
+    "episode": null,
+    "style": "",
+    "legacyEpisode": 15
   }
 ];
