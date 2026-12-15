@@ -268,7 +268,7 @@ window.EPISODES = [
     "title": "Hyjal Summit — The Mushroom Massacre",
     "category": "Raid",
     "location": "Hyjal Summit",
-    "summary": "Bandalar defeated in two attempts. What followed was 22 wipes against Ancient of Decay, relentless mushroom explosions, Mycosis and a heartbreaking final attempt at 5.24% HP. Noctis will return!",
+    "summary": "Bandalar fell in just two attempts, but Ancient of Decay proved to be a nightmare. After relentless Spore Explosions, spreading Mycosis and 22 attempts, victory seemed within reach at 5.24% HP. Just when Noctis thought they had it, the adds respawned behind the raid, taking down Azoic first and turning her into an angel. Victory slipped away in seconds. So close, yet so far. Noctis will return!",
     "cast": [
       "Decon Frosty",
       "Niko Tin",
@@ -286,8 +286,8 @@ window.EPISODES = [
       "Immortal Dao"
     ],
     "style": "Cinematic 3D Fantasy",
-    "image": "images/comics/artwork-16.jpeg",
-    "thumb": "images/thumbs/artwork-16.webp"
+    "image": "images/comics/artwork-16-1797324613038.jpeg",
+    "thumb": "images/thumbs/artwork-16-1797324613038.webp"
   },
   {
     "id": 17,
