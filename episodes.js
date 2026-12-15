@@ -286,8 +286,8 @@ window.EPISODES = [
       "Immortal Dao"
     ],
     "style": "Cinematic 3D Fantasy",
-    "image": "images/comics/artwork-16-1797324613038.jpeg",
-    "thumb": "images/thumbs/artwork-16-1797324613038.webp"
+    "image": "images/comics/artwork-16-1797325246150.jpeg",
+    "thumb": "images/thumbs/artwork-16-1797325246150.webp"
   },
   {
     "id": 17,
