@@ -260,5 +260,54 @@ window.EPISODES = [
     "episode": null,
     "style": "",
     "legacyEpisode": 15
+  },
+  {
+    "id": 16,
+    "type": "comic",
+    "episode": 15,
+    "title": "Hyjal Summit — The Mushroom Massacre",
+    "category": "Raid",
+    "location": "Hyjal Summit",
+    "summary": "Bandalar defeated in two attempts. What followed was 22 wipes against Ancient of Decay, relentless mushroom explosions, Mycosis and a heartbreaking final attempt at 5.24% HP. Noctis will return!",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal",
+      "Moogorn Bullring",
+      "Marvo Martia",
+      "Dizzy Sneak",
+      "Azoic Walker",
+      "Zeph Haropi",
+      "Mireile Hopedrain",
+      "Vespera Ashward",
+      "Immortal Dao"
+    ],
+    "style": "Cinematic 3D Fantasy",
+    "image": "images/comics/artwork-16.jpeg",
+    "thumb": "images/thumbs/artwork-16.webp"
+  },
+  {
+    "id": 17,
+    "type": "award",
+    "episode": null,
+    "title": "Hyjal Summit — The Mushroom Awards",
+    "category": "Guild Event",
+    "location": "Hyjal Summit",
+    "summary": "Twenty-two wipes, 152 recorded combat deaths and 270 Mycosis dispel events. Noctis celebrates its most memorable mushroom-related achievements in an awards ceremony hosted by Mireile Hopedrain.",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Marvo Martia",
+      "Azoic Walker",
+      "Mireile Hopedrain",
+      "Vespera Ashward",
+      "Immortal Dao"
+    ],
+    "style": "Cute 3D Warcraft",
+    "image": "images/comics/artwork-17.jpeg",
+    "thumb": "images/thumbs/artwork-17.webp"
   }
 ];
