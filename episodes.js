@@ -309,5 +309,29 @@ window.EPISODES = [
     "style": "Cute 3D Warcraft",
     "image": "images/comics/artwork-17.jpeg",
     "thumb": "images/thumbs/artwork-17.webp"
+  },
+  {
+    "id": 18,
+    "type": "memory",
+    "episode": null,
+    "title": "Barrow Deeps — Conquered… For Now!",
+    "category": "Raid",
+    "location": "Barrow Deeps",
+    "summary": "From two bosses down to conquering all five currently accessible encounters! Noctis returns to Barrow Deeps and defeats Chillhowl, Amethrax, Khalith the Dreadspinner, Elder Tangleclaw and Well of Sorrow. Decon proudly celebrates with his newly acquired Gallowsbough staff. A well-earned victory for the guild. Until the next bosses unlock!",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal",
+      "Moogorn Bullring",
+      "Zeph Haropi",
+      "Vespera Ashward",
+      "Nashi Nashi",
+      "Slim Wadey"
+    ],
+    "style": "Cute 3D Warcraft",
+    "image": "images/comics/artwork-18.jpeg",
+    "thumb": "images/thumbs/artwork-18.webp"
   }
 ];
