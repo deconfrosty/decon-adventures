@@ -333,5 +333,28 @@ window.EPISODES = [
     "style": "Cute 3D Warcraft",
     "image": "images/comics/artwork-18.jpeg",
     "thumb": "images/thumbs/artwork-18.webp"
+  },
+  {
+    "id": 19,
+    "type": "comic",
+    "episode": 16,
+    "title": "Your Other Back!",
+    "category": "Raid",
+    "location": "Hyjal Summit",
+    "summary": "During Noctis' Hyjal Summit raid, Vespera and Niko were each tanking a Stone Giant when Mireile instructed them to back up. Vespera moved uphill, while Niko went in the completely opposite direction, sending the raid into a chorus of “UP THE HILL!”, “YOUR OTHER BACK!” and “WRONG WAY!”\nDespite Niko's questionable sense of direction, Noctis defeated seven bosses, including the infamous Ancient of Decay that previously caused 22 wipes. Priestess of the Eclipse remains our next challenge!",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Zeph Haropi",
+      "Mireile Hopedrain",
+      "Vespera Ashward",
+      "Immortal Dao",
+      "Nashi Nashi"
+    ],
+    "style": "Cute 3D Warcraft",
+    "image": "images/comics/artwork-19.jpeg",
+    "thumb": "images/thumbs/artwork-19.webp"
   }
 ];
