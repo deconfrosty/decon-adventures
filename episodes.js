@@ -356,5 +356,29 @@ window.EPISODES = [
     "style": "Cute 3D Warcraft",
     "image": "images/comics/artwork-19.jpeg",
     "thumb": "images/thumbs/artwork-19.webp"
+  },
+  {
+    "id": 20,
+    "type": "memory",
+    "episode": null,
+    "title": "Decon Frosty — Temporarily AFK",
+    "category": "Guild Event",
+    "location": "Orgrimmar",
+    "summary": "Decon Frosty is temporarily trading Azeroth for a holiday in China until 31 December. With a heavy heart, a packed suitcase and his trusty Gallowsbough, he boards the zeppelin as his Noctis guildies wave goodbye.\n\nHis biggest concern? Being replaced as the healer and missing out on all the raid loot. Naturally, Niko makes no promises. Even Ta'shkal sheds a tear!\n\nOn holiday, but still thinking about Azeroth. See you all on 31 December!",
+    "cast": [
+      "Decon Frosty",
+      "Niko Tin",
+      "Tipi Zhanshi",
+      "Nimashet Pryde",
+      "Moo Peng",
+      "Ta’shkal",
+      "Mireile Hopedrain",
+      "Vespera Ashward",
+      "Immortal Dao",
+      "Slim Wadey"
+    ],
+    "style": "Cute 3D Warcraft",
+    "image": "images/comics/artwork-20.jpeg",
+    "thumb": "images/thumbs/artwork-20.webp"
   }
 ];
